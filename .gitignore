@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__/
+assets/
+final_output.mp4

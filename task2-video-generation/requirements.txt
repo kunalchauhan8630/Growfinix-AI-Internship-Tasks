@@ -1,0 +1,5 @@
+moviepy>=2.0
+gTTS
+Pillow
+numpy
+google-genai
